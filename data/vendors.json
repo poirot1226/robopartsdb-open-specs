@@ -1,0 +1,416 @@
+{
+  "dataset_version": "2026.12.29-poc-v3",
+  "checked_at": "2026-12-29",
+  "license": "CC-BY-4.0",
+  "core_component_vendor_count": 27,
+  "core_component_vendors": [
+    {
+      "vendor_no": 1,
+      "vendor_id": "harmonic-drive",
+      "name": "Harmonic Drive",
+      "country": "JP/US/DE",
+      "primary_category": "harmonic_reducers",
+      "categories": [
+        "harmonic_reducers",
+        "actuators"
+      ],
+      "has_dedicated_profile": true,
+      "profile_slug": "/vendors/harmonic-drive/",
+      "official_url": "https://www.harmonicdrive.net/",
+      "tier": "Tier B (Official Site + Datasheet PDF)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 2,
+      "vendor_id": "leaderdrive",
+      "name": "Leaderdrive",
+      "country": "CN",
+      "primary_category": "harmonic_reducers",
+      "categories": [
+        "harmonic_reducers"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://www.leaderdrive.com/",
+      "tier": "Tier B (Official Site + LHS/LHD Catalog)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 3,
+      "vendor_id": "schaeffler",
+      "name": "Schaeffler",
+      "country": "DE",
+      "primary_category": "harmonic_reducers",
+      "categories": [
+        "harmonic_reducers",
+        "actuators"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://medias.schaeffler.us/en/rotary-motion",
+      "tier": "Tier B (Official TPI 275 & CASM-32 PDF Catalogs)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 4,
+      "vendor_id": "cubemars",
+      "name": "CubeMars",
+      "country": "CN",
+      "primary_category": "actuators",
+      "categories": [
+        "actuators"
+      ],
+      "has_dedicated_profile": true,
+      "profile_slug": "/vendors/cubemars/",
+      "official_url": "https://www.cubemars.com/",
+      "tier": "Tier A (Official SSR Spec Tables & Direct USD Prices)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 5,
+      "vendor_id": "damiao",
+      "name": "Damiao Technology",
+      "country": "CN",
+      "primary_category": "actuators",
+      "categories": [
+        "actuators"
+      ],
+      "has_dedicated_profile": true,
+      "profile_slug": "/vendors/damiao/",
+      "official_url": "https://docs.openarm.dev/",
+      "tier": "Tier A/B (Official Manuals + OpenArm Docs + Distributor USD Prices)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 6,
+      "vendor_id": "maxon",
+      "name": "Maxon",
+      "country": "CH",
+      "primary_category": "actuators",
+      "categories": [
+        "actuators"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://epaper.maxongroup.com/",
+      "tier": "Tier B (Official EC-i / EC Frameless Datasheet PDF)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 7,
+      "vendor_id": "rollvis",
+      "name": "Rollvis SA",
+      "country": "CH",
+      "primary_category": "actuators",
+      "categories": [
+        "actuators"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://rollvis.com/",
+      "tier": "Tier A/B (Official Site + RV Roller Screw Catalog)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 8,
+      "vendor_id": "firgelli",
+      "name": "Firgelli Automations",
+      "country": "US",
+      "primary_category": "actuators",
+      "categories": [
+        "actuators"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://www.firgelli.com/collections/linear-actuators",
+      "tier": "Tier A (Official Store SSR Specs & USD Price)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 9,
+      "vendor_id": "lin-engineering",
+      "name": "Lin Engineering",
+      "country": "US",
+      "primary_category": "actuators",
+      "categories": [
+        "actuators"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://www.linengineering.com/products/stepper-motors",
+      "tier": "Tier A (Official SSR Product Matrix)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 10,
+      "vendor_id": "wuji",
+      "name": "Wuji Technology",
+      "country": "CN",
+      "primary_category": "dexterous_hands",
+      "categories": [
+        "dexterous_hands"
+      ],
+      "has_dedicated_profile": true,
+      "profile_slug": "/vendors/wuji/",
+      "official_url": "https://www.wuji.tech/",
+      "tier": "Tier A (Official Site + Authorized Distributor Specs & USD Price)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 11,
+      "vendor_id": "inspire-robots",
+      "name": "Inspire Robots",
+      "country": "CN",
+      "primary_category": "dexterous_hands",
+      "categories": [
+        "dexterous_hands",
+        "actuators"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://en.inspire-robots.com/product-sitemap.xml",
+      "tier": "Tier A (Official SSR Product Specs)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 12,
+      "vendor_id": "wonik-robotics",
+      "name": "Wonik Robotics (Allegro Hand)",
+      "country": "KR",
+      "primary_category": "dexterous_hands",
+      "categories": [
+        "dexterous_hands"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://www.allegrohand.com/",
+      "tier": "Tier A (Official Product Portal & Authorized Spec Sheets)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 13,
+      "vendor_id": "hesai",
+      "name": "Hesai Technology",
+      "country": "CN",
+      "primary_category": "lidar_3d",
+      "categories": [
+        "lidar_3d"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://www.hesaitech.com/product/jt16/",
+      "tier": "Tier A (Official Product Page + ROS 2 Repo)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 14,
+      "vendor_id": "robosense",
+      "name": "RoboSense",
+      "country": "CN",
+      "primary_category": "lidar_3d",
+      "categories": [
+        "lidar_3d"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://www.robosense.ai/en",
+      "tier": "Tier A (Official Portal + Airy Datasheet)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 15,
+      "vendor_id": "livox",
+      "name": "Livox",
+      "country": "CN",
+      "primary_category": "lidar_3d",
+      "categories": [
+        "lidar_3d"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://www.livoxtech.com/mid-360",
+      "tier": "Tier A (Official SSR Spec Page)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 16,
+      "vendor_id": "ouster",
+      "name": "Ouster",
+      "country": "US",
+      "primary_category": "lidar_3d",
+      "categories": [
+        "lidar_3d"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://ouster.com/products/hardware/os1-lidar-sensor",
+      "tier": "Tier A (Official SSR Spec Page + Rev8 Catalog)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 17,
+      "vendor_id": "ati-industrial",
+      "name": "ATI Industrial Automation",
+      "country": "US",
+      "primary_category": "force_torque_6axis",
+      "categories": [
+        "force_torque_6axis"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://www.ati-ia.com/products/ft/sensors.aspx",
+      "tier": "Tier A (Official F/T Catalog + Authorized Distributor Price)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 18,
+      "vendor_id": "bota-systems",
+      "name": "Bota Systems",
+      "country": "CH",
+      "primary_category": "force_torque_6axis",
+      "categories": [
+        "force_torque_6axis"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://botasys.com/force-torque-sensors/sensone/",
+      "tier": "Tier A (Official Spec Page + Authorized Store Heavy-Range SKU)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 19,
+      "vendor_id": "robotiq",
+      "name": "Robotiq",
+      "country": "CA",
+      "primary_category": "force_torque_6axis",
+      "categories": [
+        "force_torque_6axis"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://robotiq.com/products/ft-300-force-torque-sensor",
+      "tier": "Tier A (Official SSR Product Spec Table)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 20,
+      "vendor_id": "onrobot",
+      "name": "OnRobot",
+      "country": "DK",
+      "primary_category": "force_torque_6axis",
+      "categories": [
+        "force_torque_6axis"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://onrobot.com/en/products/hex-6-axis-force-torque-sensor",
+      "tier": "Tier A (Official SSR Product Page + HEX Datasheet)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 21,
+      "vendor_id": "kunwei",
+      "name": "Kunwei Technology",
+      "country": "CN",
+      "primary_category": "force_torque_6axis",
+      "categories": [
+        "force_torque_6axis"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://www.czkunweitech.com/",
+      "tier": "Tier A/B (Official Site + KWR75 Series Datasheet)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 22,
+      "vendor_id": "sri",
+      "name": "SRI (Sunrise Instruments)",
+      "country": "CN/US",
+      "primary_category": "force_torque_6axis",
+      "categories": [
+        "force_torque_6axis"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://www.srisensor.com/",
+      "tier": "Tier A/B (Official Site + M3703 Series Datasheet)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 23,
+      "vendor_id": "orbbec",
+      "name": "Orbbec",
+      "country": "CN/US",
+      "primary_category": "depth_cameras_3d",
+      "categories": [
+        "depth_cameras_3d"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://www.orbbec.com/products/stereo-vision-camera/gemini-335l/",
+      "tier": "Tier A (Official SSR Spec Pages + Distributor Price)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 24,
+      "vendor_id": "stereolabs",
+      "name": "Stereolabs",
+      "country": "FR/US",
+      "primary_category": "depth_cameras_3d",
+      "categories": [
+        "depth_cameras_3d"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://www.stereolabs.com/products/zed-x",
+      "tier": "Tier A (Official Direct USD Prices & Specs)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 25,
+      "vendor_id": "luxonis",
+      "name": "Luxonis",
+      "country": "US",
+      "primary_category": "depth_cameras_3d",
+      "categories": [
+        "depth_cameras_3d"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://shop.luxonis.com/products/oak-d-pro",
+      "tier": "Tier A (Official Store SSR Specs & USD Price)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 26,
+      "vendor_id": "realsense",
+      "name": "RealSense",
+      "country": "US",
+      "primary_category": "depth_cameras_3d",
+      "categories": [
+        "depth_cameras_3d"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://www.realsenseai.com/",
+      "tier": "Tier A (Official Series Pages & Direct USD Prices)",
+      "status": "In Production"
+    },
+    {
+      "vendor_no": 27,
+      "vendor_id": "microsoft-azure-kinect",
+      "name": "Microsoft (Azure Kinect DK — Legacy Benchmark)",
+      "country": "US",
+      "primary_category": "depth_cameras_3d",
+      "categories": [
+        "depth_cameras_3d"
+      ],
+      "has_dedicated_profile": false,
+      "profile_slug": null,
+      "official_url": "https://learn.microsoft.com/en-us/previous-versions/azure/kinect-dk/hardware-specification",
+      "tier": "Tier A (Microsoft Learn Hardware Archive)",
+      "status": "Discontinued"
+    }
+  ]
+}

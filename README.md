@@ -15,8 +15,8 @@ Live interactive filters, engineering comparison charts, and the 7-subsystem BOM
 | File | Records | Contents |
 | :--- | :---: | :--- |
 | `data/parts_specs.json` | 69 | Normalized specs, SI units, pricing status, lifecycle status, and primary datasheet/store URLs |
-| `data/parts_specs.csv` | 69 | Flat CSV export of all 69 SKUs for pandas / spreadsheet analysis |
-| `data/vendors.json` | 27 | Component supplier profiles with public CAD/STEP and MOQ disclosure fields |
+| `data/parts_specs.csv` | 69 (+1 disclaimer) | RFC 4180 flat CSV export of all 69 SKUs with formula-safe escaping and `vendor-stated` trailer row |
+| `data/vendors.json` | 27 (+9 isolated OEMs) | Component supplier profiles with `public_cad_access` and `moq_lead_time` fields plus isolated system OEM list |
 | `data/bom_baseline.json` | 4 tiers | Editable 7-subsystem humanoid BOM cost baseline (`Prototype` through `10,000-unit` assumptions) |
 
 ## Methodology & Data Integrity Rules

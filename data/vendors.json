@@ -18,7 +18,9 @@
       "profile_slug": "/vendors/harmonic-drive/",
       "official_url": "https://www.harmonicdrive.net/",
       "tier": "Tier B (Official Site + Datasheet PDF)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Public Portal (STEP/CAD)",
+      "moq_lead_time": "Undisclosed"
     },
     {
       "vendor_no": 2,
@@ -33,7 +35,9 @@
       "profile_slug": null,
       "official_url": "https://www.leaderdrive.com/",
       "tier": "Tier B (Official Site + LHS/LHD Catalog)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Undisclosed",
+      "moq_lead_time": "Undisclosed"
     },
     {
       "vendor_no": 3,
@@ -49,7 +53,9 @@
       "profile_slug": null,
       "official_url": "https://medias.schaeffler.us/en/rotary-motion",
       "tier": "Tier B (Official TPI 275 & CASM-32 PDF Catalogs)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Public Portal (STEP/CAD)",
+      "moq_lead_time": "Undisclosed"
     },
     {
       "vendor_no": 4,
@@ -64,7 +70,9 @@
       "profile_slug": "/vendors/cubemars/",
       "official_url": "https://www.cubemars.com/",
       "tier": "Tier A (Official SSR Spec Tables & Direct USD Prices)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Public Portal (STEP/CAD)",
+      "moq_lead_time": "1 unit (Direct Store) · Lead Time Undisclosed"
     },
     {
       "vendor_no": 5,
@@ -79,7 +87,9 @@
       "profile_slug": "/vendors/damiao/",
       "official_url": "https://docs.openarm.dev/",
       "tier": "Tier A/B (Official Manuals + OpenArm Docs + Distributor USD Prices)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Public Portal (STEP/CAD)",
+      "moq_lead_time": "Undisclosed"
     },
     {
       "vendor_no": 6,
@@ -94,7 +104,9 @@
       "profile_slug": null,
       "official_url": "https://epaper.maxongroup.com/",
       "tier": "Tier B (Official EC-i / EC Frameless Datasheet PDF)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Public Portal (STEP/CAD)",
+      "moq_lead_time": "Undisclosed"
     },
     {
       "vendor_no": 7,
@@ -109,7 +121,9 @@
       "profile_slug": null,
       "official_url": "https://rollvis.com/",
       "tier": "Tier A/B (Official Site + RV Roller Screw Catalog)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Undisclosed",
+      "moq_lead_time": "Undisclosed"
     },
     {
       "vendor_no": 8,
@@ -124,7 +138,9 @@
       "profile_slug": null,
       "official_url": "https://www.firgelli.com/collections/linear-actuators",
       "tier": "Tier A (Official Store SSR Specs & USD Price)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Undisclosed",
+      "moq_lead_time": "1 unit (Direct Store) · Lead Time Undisclosed"
     },
     {
       "vendor_no": 9,
@@ -139,7 +155,9 @@
       "profile_slug": null,
       "official_url": "https://www.linengineering.com/products/stepper-motors",
       "tier": "Tier A (Official SSR Product Matrix)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Undisclosed",
+      "moq_lead_time": "Undisclosed"
     },
     {
       "vendor_no": 10,
@@ -154,7 +172,9 @@
       "profile_slug": "/vendors/wuji/",
       "official_url": "https://www.wuji.tech/",
       "tier": "Tier A (Official Site + Authorized Distributor Specs & USD Price)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Undisclosed",
+      "moq_lead_time": "Undisclosed"
     },
     {
       "vendor_no": 11,
@@ -168,9 +188,11 @@
       ],
       "has_dedicated_profile": false,
       "profile_slug": null,
-      "official_url": "https://en.inspire-robots.com/product-sitemap.xml",
+      "official_url": "https://en.inspire-robots.com/",
       "tier": "Tier A (Official SSR Product Specs)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Undisclosed",
+      "moq_lead_time": "Undisclosed"
     },
     {
       "vendor_no": 12,
@@ -185,7 +207,9 @@
       "profile_slug": null,
       "official_url": "https://www.allegrohand.com/",
       "tier": "Tier A (Official Product Portal & Authorized Spec Sheets)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Undisclosed",
+      "moq_lead_time": "Undisclosed"
     },
     {
       "vendor_no": 13,
@@ -200,7 +224,9 @@
       "profile_slug": null,
       "official_url": "https://www.hesaitech.com/product/jt16/",
       "tier": "Tier A (Official Product Page + ROS 2 Repo)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Public Portal (STEP/CAD)",
+      "moq_lead_time": "Undisclosed"
     },
     {
       "vendor_no": 14,
@@ -215,7 +241,9 @@
       "profile_slug": null,
       "official_url": "https://www.robosense.ai/en",
       "tier": "Tier A (Official Portal + Airy Datasheet)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Public Portal (STEP/CAD)",
+      "moq_lead_time": "Undisclosed"
     },
     {
       "vendor_no": 15,
@@ -230,7 +258,9 @@
       "profile_slug": null,
       "official_url": "https://www.livoxtech.com/mid-360",
       "tier": "Tier A (Official SSR Spec Page)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Public Portal (STEP/CAD)",
+      "moq_lead_time": "Undisclosed"
     },
     {
       "vendor_no": 16,
@@ -245,7 +275,9 @@
       "profile_slug": null,
       "official_url": "https://ouster.com/products/hardware/os1-lidar-sensor",
       "tier": "Tier A (Official SSR Spec Page + Rev8 Catalog)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Public Portal (STEP/CAD)",
+      "moq_lead_time": "Undisclosed"
     },
     {
       "vendor_no": 17,
@@ -260,7 +292,9 @@
       "profile_slug": null,
       "official_url": "https://www.ati-ia.com/products/ft/sensors.aspx",
       "tier": "Tier A (Official F/T Catalog + Authorized Distributor Price)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Public Portal (STEP/CAD)",
+      "moq_lead_time": "Undisclosed"
     },
     {
       "vendor_no": 18,
@@ -275,7 +309,9 @@
       "profile_slug": null,
       "official_url": "https://botasys.com/force-torque-sensors/sensone/",
       "tier": "Tier A (Official Spec Page + Authorized Store Heavy-Range SKU)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Public Portal (STEP/CAD)",
+      "moq_lead_time": "Undisclosed"
     },
     {
       "vendor_no": 19,
@@ -290,7 +326,9 @@
       "profile_slug": null,
       "official_url": "https://robotiq.com/products/ft-300-force-torque-sensor",
       "tier": "Tier A (Official SSR Product Spec Table)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Public Portal (STEP/CAD)",
+      "moq_lead_time": "Undisclosed"
     },
     {
       "vendor_no": 20,
@@ -305,7 +343,9 @@
       "profile_slug": null,
       "official_url": "https://onrobot.com/en/products/hex-6-axis-force-torque-sensor",
       "tier": "Tier A (Official SSR Product Page + HEX Datasheet)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Public Portal (STEP/CAD)",
+      "moq_lead_time": "Undisclosed"
     },
     {
       "vendor_no": 21,
@@ -320,7 +360,9 @@
       "profile_slug": null,
       "official_url": "https://www.czkunweitech.com/",
       "tier": "Tier A/B (Official Site + KWR75 Series Datasheet)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Undisclosed",
+      "moq_lead_time": "Undisclosed"
     },
     {
       "vendor_no": 22,
@@ -335,7 +377,9 @@
       "profile_slug": null,
       "official_url": "https://www.srisensor.com/",
       "tier": "Tier A/B (Official Site + M3703 Series Datasheet)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Undisclosed",
+      "moq_lead_time": "Undisclosed"
     },
     {
       "vendor_no": 23,
@@ -350,7 +394,9 @@
       "profile_slug": null,
       "official_url": "https://www.orbbec.com/products/stereo-vision-camera/gemini-335l/",
       "tier": "Tier A (Official SSR Spec Pages + Distributor Price)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Public Portal (STEP/CAD)",
+      "moq_lead_time": "1 unit (Direct Store) · Lead Time Undisclosed"
     },
     {
       "vendor_no": 24,
@@ -365,7 +411,9 @@
       "profile_slug": null,
       "official_url": "https://www.stereolabs.com/products/zed-x",
       "tier": "Tier A (Official Direct USD Prices & Specs)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Public Portal (STEP/CAD)",
+      "moq_lead_time": "1 unit (Direct Store) · Lead Time Undisclosed"
     },
     {
       "vendor_no": 25,
@@ -380,7 +428,9 @@
       "profile_slug": null,
       "official_url": "https://shop.luxonis.com/products/oak-d-pro",
       "tier": "Tier A (Official Store SSR Specs & USD Price)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Public Portal (STEP/CAD)",
+      "moq_lead_time": "1 unit (Direct Store) · Lead Time Undisclosed"
     },
     {
       "vendor_no": 26,
@@ -395,7 +445,9 @@
       "profile_slug": null,
       "official_url": "https://www.realsenseai.com/",
       "tier": "Tier A (Official Series Pages & Direct USD Prices)",
-      "status": "In Production"
+      "status": "In Production",
+      "public_cad_access": "Public Portal (STEP/CAD)",
+      "moq_lead_time": "1 unit (Direct Store) · Lead Time Undisclosed"
     },
     {
       "vendor_no": 27,
@@ -410,7 +462,103 @@
       "profile_slug": null,
       "official_url": "https://learn.microsoft.com/en-us/previous-versions/azure/kinect-dk/hardware-specification",
       "tier": "Tier A (Microsoft Learn Hardware Archive)",
-      "status": "Discontinued"
+      "status": "Discontinued",
+      "public_cad_access": "Undisclosed",
+      "moq_lead_time": "Undisclosed"
+    }
+  ],
+  "isolated_system_oem_blocklist": [
+    "Unitree",
+    "Figure",
+    "Agility",
+    "Tesla",
+    "AGIBOT",
+    "Booster",
+    "Sanctuary",
+    "Boston Dynamics",
+    "OpenArm"
+  ],
+  "reference_whole_robot_oems": [
+    {
+      "oem_id": "unitree",
+      "name": "Unitree Robotics",
+      "system_type": "Whole Humanoid OEM (G1 / H1 / H2)",
+      "is_component_supplier": false,
+      "reference_price_usd": 21500,
+      "reference_model": "Unitree G1 Basic",
+      "source_url": "https://www.roboticscenter.ai/store/product/unitree-g1"
+    },
+    {
+      "oem_id": "figure",
+      "name": "Figure AI",
+      "system_type": "Whole Humanoid OEM (Figure 02)",
+      "is_component_supplier": false,
+      "reference_price_usd": null,
+      "reference_model": "Figure 02",
+      "source_url": "https://www.figure.ai/"
+    },
+    {
+      "oem_id": "agility",
+      "name": "Agility Robotics",
+      "system_type": "Whole Humanoid OEM (Digit)",
+      "is_component_supplier": false,
+      "reference_price_usd": null,
+      "reference_model": "Digit",
+      "source_url": "https://agilityrobotics.com/"
+    },
+    {
+      "oem_id": "tesla",
+      "name": "Tesla",
+      "system_type": "Whole Humanoid OEM (Optimus)",
+      "is_component_supplier": false,
+      "reference_price_usd": null,
+      "reference_model": "Optimus Gen 2/3",
+      "source_url": "https://www.tesla.com/AI"
+    },
+    {
+      "oem_id": "agibot",
+      "name": "AGIBOT (Zhiyuan)",
+      "system_type": "Whole Humanoid OEM (Raise A2 / X1)",
+      "is_component_supplier": false,
+      "reference_price_usd": null,
+      "reference_model": "AGIBOT X1 / G2",
+      "source_url": "https://www.agibot.com/"
+    },
+    {
+      "oem_id": "booster",
+      "name": "Booster Robotics",
+      "system_type": "Whole Humanoid OEM (Booster T1)",
+      "is_component_supplier": false,
+      "reference_price_usd": null,
+      "reference_model": "Booster T1",
+      "source_url": "https://www.boosterobotics.com/"
+    },
+    {
+      "oem_id": "sanctuary",
+      "name": "Sanctuary AI",
+      "system_type": "Whole Humanoid OEM (Phoenix)",
+      "is_component_supplier": false,
+      "reference_price_usd": null,
+      "reference_model": "Phoenix",
+      "source_url": "https://sanctuary.ai/"
+    },
+    {
+      "oem_id": "boston-dynamics",
+      "name": "Boston Dynamics",
+      "system_type": "Whole Humanoid OEM (Electric Atlas)",
+      "is_component_supplier": false,
+      "reference_price_usd": null,
+      "reference_model": "Atlas (Electric)",
+      "source_url": "https://bostondynamics.com/atlas/"
+    },
+    {
+      "oem_id": "openarm",
+      "name": "OpenArm (Enactic / RC)",
+      "system_type": "Open-Source 7-DoF / 14-DoF Humanoid Arm System",
+      "is_component_supplier": false,
+      "reference_price_usd": 8000,
+      "reference_model": "RC OpenArm V1 Follower (7-DoF Single Arm)",
+      "source_url": "https://www.roboticscenter.ai/store/product/openarm"
     }
   ]
 }

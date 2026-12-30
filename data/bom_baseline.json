@@ -1,6 +1,7 @@
 {
   "dataset_version": "2026.12.29-poc-v3",
   "checked_at": "2026-12-29",
+  "license": "CC-BY-4.0",
   "disclaimer": "All figures are vendor-stated or explicitly marked as editable tier assumptions, not independently measured.",
   "subsystems_order": [
     "actuators",
@@ -14,7 +15,7 @@
   "volume_tiers": {
     "prototype_1pc": {
       "units": 1,
-      "discount_factor": 1.0,
+      "discount_factor": 1,
       "price_basis": "tier-assumption",
       "label": "1 Unit (Prototype / Lab)"
     },
@@ -55,55 +56,50 @@
           "sourcing_tier": "prototype_1pc",
           "status": "In Production",
           "source_url": "https://www.cubemars.com/product/ak80-9-v3-0-robotic-actuator.html",
-          "snapshot_id": "cubemars_ak80_9",
           "checked_at": "2026-12-29"
         },
         "reducers": {
           "subsystem": "reducers",
           "reference_spec": "Integrated planetary stages inside QDD housings (no separate harmonic gear purchase)",
           "qty_per_robot": 0,
-          "unit_price_usd": 0.0,
+          "unit_price_usd": 0,
           "price_basis": "vendor-stated",
           "sourcing_tier": "prototype_1pc",
           "status": "In Production",
           "source_url": "https://www.cubemars.com/product/ak80-9-v3-0-robotic-actuator.html",
-          "snapshot_id": "cubemars_ak80_9",
           "checked_at": "2026-12-29"
         },
         "compute": {
           "subsystem": "compute",
           "reference_spec": "NVIDIA Jetson Orin NX 16GB (100/157 TOPS) + Carrier & CAN-FD Hub",
           "qty_per_robot": 1,
-          "unit_price_usd": 899.0,
+          "unit_price_usd": 899,
           "price_basis": "tier-assumption",
           "sourcing_tier": "prototype_1pc",
           "status": "In Production",
           "source_url": "https://developer.nvidia.com/embedded/jetson-modules",
-          "snapshot_id": "nvidia_jetson",
           "checked_at": "2026-12-29"
         },
         "battery_bms": {
           "subsystem": "battery_bms",
           "reference_spec": "48V 15Ah (720 Wh) Smart Li-Ion Pack + 100A Peak BMS",
           "qty_per_robot": 1,
-          "unit_price_usd": 650.0,
+          "unit_price_usd": 650,
           "price_basis": "tier-assumption",
           "sourcing_tier": "prototype_1pc",
           "status": "In Production",
           "source_url": "https://docs.openarm.dev/",
-          "snapshot_id": "openarm_docs",
           "checked_at": "2026-12-29"
         },
         "frame_harness": {
           "subsystem": "frame_harness",
           "reference_spec": "CNC 6061-T6/7075 Aluminum Chassis, Bearings & High-Flex CAN Harness",
           "qty_per_robot": 1,
-          "unit_price_usd": 1800.0,
+          "unit_price_usd": 1800,
           "price_basis": "tier-assumption",
           "sourcing_tier": "prototype_1pc",
           "status": "In Production",
           "source_url": "https://docs.openarm.dev/",
-          "snapshot_id": "openarm_docs",
           "checked_at": "2026-12-29"
         }
       }
@@ -116,60 +112,55 @@
           "subsystem": "actuators",
           "reference_spec": "16x QDD/Planetary Modules (AK80-64/Damiao DM-J10010 mix) + 12x RI Frameless BLDC + FOC Drives",
           "qty_per_robot": 28,
-          "unit_price_usd": 520.0,
+          "unit_price_usd": 520,
           "price_basis": "tier-assumption",
           "sourcing_tier": "prototype_1pc",
           "status": "In Production",
           "source_url": "https://www.cubemars.com/product/ak80-64-kv80-robotic-actuator.html",
-          "snapshot_id": "cubemars_ak80_64",
           "checked_at": "2026-12-29"
         },
         "reducers": {
           "subsystem": "reducers",
           "reference_spec": "12x Size 14–20 Strain-Wave Harmonic Reducers (LHD/CSD Class for Shoulder/Waist/Ankle)",
           "qty_per_robot": 12,
-          "unit_price_usd": 420.0,
+          "unit_price_usd": 420,
           "price_basis": "tier-assumption",
           "sourcing_tier": "prototype_1pc",
           "status": "In Production",
           "source_url": "https://www.leaderdrive.com/",
-          "snapshot_id": "leaderdrive_home",
           "checked_at": "2026-12-29"
         },
         "compute": {
           "subsystem": "compute",
           "reference_spec": "Dual-SoC: NVIDIA Jetson AGX Orin 64GB (275 TOPS) + Real-Time EtherCAT MCU",
           "qty_per_robot": 1,
-          "unit_price_usd": 2150.0,
+          "unit_price_usd": 2150,
           "price_basis": "tier-assumption",
           "sourcing_tier": "prototype_1pc",
           "status": "In Production",
           "source_url": "https://developer.nvidia.com/embedded/jetson-modules",
-          "snapshot_id": "nvidia_jetson",
           "checked_at": "2026-12-29"
         },
         "battery_bms": {
           "subsystem": "battery_bms",
           "reference_spec": "48V 25Ah (1.2 kWh) Quick-Swap Pack + Automotive-Grade BMS",
           "qty_per_robot": 1,
-          "unit_price_usd": 1150.0,
+          "unit_price_usd": 1150,
           "price_basis": "tier-assumption",
           "sourcing_tier": "prototype_1pc",
           "status": "In Production",
           "source_url": "https://docs.openarm.dev/",
-          "snapshot_id": "openarm_docs",
           "checked_at": "2026-12-29"
         },
         "frame_harness": {
           "subsystem": "frame_harness",
           "reference_spec": "7075-T6 Billet/Forged Structural Links, Cross-Roller Bearings & Slip-Ring Harness",
           "qty_per_robot": 1,
-          "unit_price_usd": 3400.0,
+          "unit_price_usd": 3400,
           "price_basis": "tier-assumption",
           "sourcing_tier": "prototype_1pc",
           "status": "In Production",
           "source_url": "https://docs.openarm.dev/",
-          "snapshot_id": "openarm_docs",
           "checked_at": "2026-12-29"
         }
       }
@@ -182,60 +173,55 @@
           "subsystem": "actuators",
           "reference_spec": "12x Planetary Roller-Screw Linear Leg Cylinders (Rollvis RV Class) + 26x Frameless Torque Motors & EtherCAT Drives",
           "qty_per_robot": 38,
-          "unit_price_usd": 780.0,
+          "unit_price_usd": 780,
           "price_basis": "tier-assumption",
           "sourcing_tier": "prototype_1pc",
           "status": "In Production",
           "source_url": "https://rollvis.com/",
-          "snapshot_id": "rollvis_home",
           "checked_at": "2026-12-29"
         },
         "reducers": {
           "subsystem": "reducers",
           "reference_spec": "18x High-Torque Strain-Wave Harmonic Gears (Harmonic Drive CSD/CSF & Schaeffler RT1 Class)",
           "qty_per_robot": 18,
-          "unit_price_usd": 680.0,
+          "unit_price_usd": 680,
           "price_basis": "tier-assumption",
           "sourcing_tier": "prototype_1pc",
           "status": "In Production",
           "source_url": "https://www.harmonicdrive.net/",
-          "snapshot_id": "harmonic_drive_home",
           "checked_at": "2026-12-29"
         },
         "compute": {
           "subsystem": "compute",
           "reference_spec": "Stereolabs ZED Box 2 (Jetson Orin NX 16GB / 1TB NVMe GMSL2 AI Capture Hub — $3,499.00 public price)",
           "qty_per_robot": 1,
-          "unit_price_usd": 3499.0,
+          "unit_price_usd": 3499,
           "price_basis": "vendor-stated",
           "sourcing_tier": "prototype_1pc",
           "status": "In Production",
           "source_url": "https://www.roboticscenter.ai/store/product/zed-box-2-orin-nx-16gb-1tb",
-          "snapshot_id": "rc_zed_box_orin_nx",
           "checked_at": "2026-12-29"
         },
         "battery_bms": {
           "subsystem": "battery_bms",
           "reference_spec": "52V 42Ah (2.2 kWh) High-Discharge Pack + Redundant Contactor BMS",
           "qty_per_robot": 1,
-          "unit_price_usd": 1950.0,
+          "unit_price_usd": 1950,
           "price_basis": "tier-assumption",
           "sourcing_tier": "prototype_1pc",
           "status": "In Production",
           "source_url": "https://docs.openarm.dev/",
-          "snapshot_id": "openarm_docs",
           "checked_at": "2026-12-29"
         },
         "frame_harness": {
           "subsystem": "frame_harness",
           "reference_spec": "Magnesium-Aluminum Castings, Titanium Fasteners, Custom GMSL2/EtherCAT Harness",
           "qty_per_robot": 1,
-          "unit_price_usd": 6200.0,
+          "unit_price_usd": 6200,
           "price_basis": "tier-assumption",
           "sourcing_tier": "prototype_1pc",
           "status": "In Production",
           "source_url": "https://docs.openarm.dev/",
-          "snapshot_id": "openarm_docs",
           "checked_at": "2026-12-29"
         }
       }
@@ -247,12 +233,11 @@
       "subsystem": "dexterous_hands",
       "reference_spec": "Spherical rubber wrist stub / blank ISO flange (0 active hand DoF)",
       "qty_per_robot": 0,
-      "unit_price_usd": 0.0,
+      "unit_price_usd": 0,
       "price_basis": "vendor-stated",
       "sourcing_tier": "prototype_1pc",
       "status": "In Production",
       "source_url": "https://docs.openarm.dev/",
-      "snapshot_id": "openarm_docs",
       "checked_at": "2026-12-29"
     },
     "gripper_2finger": {
@@ -260,12 +245,11 @@
       "subsystem": "dexterous_hands",
       "reference_spec": "2x Parallel/Adaptive 2-Finger Electric Grippers (Inspire EG2-4C / Robotiq 2F Class)",
       "qty_per_robot": 2,
-      "unit_price_usd": 1150.0,
+      "unit_price_usd": 1150,
       "price_basis": "tier-assumption",
       "sourcing_tier": "prototype_1pc",
       "status": "In Production",
       "source_url": "https://en.inspire-robots.com/product/eg2-4c/",
-      "snapshot_id": "inspire_eg2_4c",
       "checked_at": "2026-12-29"
     },
     "linkage_6dof_hand": {
@@ -273,12 +257,11 @@
       "subsystem": "dexterous_hands",
       "reference_spec": "2x 6-Active-DoF / 12-Joint Linkage Hands (Inspire RH56DFX Class)",
       "qty_per_robot": 2,
-      "unit_price_usd": 3600.0,
+      "unit_price_usd": 3600,
       "price_basis": "tier-assumption",
       "sourcing_tier": "prototype_1pc",
       "status": "In Production",
       "source_url": "https://en.inspire-robots.com/product/rh56dfx/",
-      "snapshot_id": "inspire_rh56dfx",
       "checked_at": "2026-12-29"
     },
     "wuji_20dof_pair": {
@@ -286,12 +269,11 @@
       "subsystem": "dexterous_hands",
       "reference_spec": "2x Wuji Hand 2 (20 Active DoF each; Left $14,600 + Right $14,600 = $29,200 Pair)",
       "qty_per_robot": 2,
-      "unit_price_usd": 14600.0,
+      "unit_price_usd": 14600,
       "price_basis": "vendor-stated",
       "sourcing_tier": "prototype_1pc",
       "status": "In Production",
       "source_url": "https://www.roboticscenter.ai/store/product/wuji-hand-2",
-      "snapshot_id": "wuji_hand_2_store",
       "checked_at": "2026-12-29"
     }
   },
@@ -301,12 +283,11 @@
       "subsystem": "sensors",
       "reference_spec": "Proprioceptive joint encoders + onboard torso MEMS IMU only ($0 external sensors)",
       "qty_per_robot": 0,
-      "unit_price_usd": 0.0,
+      "unit_price_usd": 0,
       "price_basis": "vendor-stated",
       "sourcing_tier": "prototype_1pc",
       "status": "In Production",
       "source_url": "https://docs.openarm.dev/",
-      "snapshot_id": "openarm_docs",
       "checked_at": "2026-12-29"
     },
     "basic_2ft_stereo": {
@@ -314,12 +295,11 @@
       "subsystem": "sensors",
       "reference_spec": "1x Orbbec Gemini 335L ($359 distributor ref) + 2x Compact 6-Axis Wrist F/T (Kunwei/SRI Tier $1,450/ea)",
       "qty_per_robot": 1,
-      "unit_price_usd": 3259.0,
+      "unit_price_usd": 3259,
       "price_basis": "tier-assumption",
       "sourcing_tier": "prototype_1pc",
       "status": "In Production",
       "source_url": "https://www.roboticscenter.ai/store/product/orbbec-gemini-335l",
-      "snapshot_id": "rc_orbbec_gemini_335l",
       "checked_at": "2026-12-29"
     },
     "standard_4ft_dual_depth": {
@@ -327,12 +307,11 @@
       "subsystem": "sensors",
       "reference_spec": "1x RealSense D455 ($650 distributor ref) + 1x D405 Wrist ($499 distributor ref) + 4x 6-Axis Wrist/Ankle F/T ($1,850/ea tier)",
       "qty_per_robot": 1,
-      "unit_price_usd": 8549.0,
+      "unit_price_usd": 8549,
       "price_basis": "tier-assumption",
       "sourcing_tier": "prototype_1pc",
       "status": "In Production",
       "source_url": "https://www.roboticscenter.ai/store/product/intel-realsense-d455",
-      "snapshot_id": "rc_realsense_d455",
       "checked_at": "2026-12-29"
     },
     "full_lidar_bota_gmsl2": {
@@ -340,12 +319,11 @@
       "subsystem": "sensors",
       "reference_spec": "3x Stereolabs ZED X GMSL2 (3x$749 distributor ref=$2,247) + 4x Bota SensONE Heavy-Range ($5,430/ea=$21,720) + 1x 3D LiDAR ($799 tier)",
       "qty_per_robot": 1,
-      "unit_price_usd": 24766.0,
+      "unit_price_usd": 24766,
       "price_basis": "tier-assumption",
       "sourcing_tier": "prototype_1pc",
       "status": "In Production",
       "source_url": "https://www.roboticscenter.ai/store/product/bota-sensone",
-      "snapshot_id": "bota_sensone_store",
       "checked_at": "2026-12-29"
     }
   },
@@ -353,34 +331,28 @@
     {
       "anchor_id": "openarm-v1-follower",
       "name": "RC OpenArm V1 Follower (7-DoF Single Arm)",
-      "price_usd": 8000.0,
+      "price_usd": 8000,
       "price_basis": "vendor-stated",
       "scope_note": "7-DoF QDD research arm kit; Leader+Follower bimanual teleop pair = $24,000 ($8,000 + $16,000)",
-      "source_url": "https://www.roboticscenter.ai/store/product/openarm",
-      "snapshot_id": "rc_openarm",
-      "snapshot_sha256": "4fd2d0b9ebc732dc9d793aa12279b19088c5150fc4fdd335bad5ff879657d82a"
+      "source_url": "https://www.roboticscenter.ai/store/product/openarm"
     },
     {
       "anchor_id": "damiao-openarm-motor-kit",
       "name": "Damiao Joint Motor System for OpenArm (24V / 48V)",
-      "price_usd": 6440.0,
-      "alt_48v_price_usd": 6590.0,
+      "price_usd": 6440,
+      "alt_48v_price_usd": 6590,
       "price_basis": "vendor-stated",
       "scope_note": "Complete bimanual Damiao QDD motor & CAN kit for OpenArm platform",
-      "source_url": "https://www.roboticscenter.ai/store/product/damiao-joint-motor-system-openarm",
-      "snapshot_id": "rc_damiao_openarm_motors",
-      "snapshot_sha256": "3cae5104d5efa994f9f8f90cc7316e21b5c54f411f7dcdb6f49fde65eceb9a06"
+      "source_url": "https://www.roboticscenter.ai/store/product/damiao-joint-motor-system-openarm"
     },
     {
       "anchor_id": "unitree-g1-basic",
       "name": "Unitree G1 Basic Humanoid Robot",
-      "price_usd": 21500.0,
-      "edu_standard_price_usd": 43800.0,
+      "price_usd": 21500,
+      "edu_standard_price_usd": 43800,
       "price_basis": "vendor-stated",
       "scope_note": "Commercial mass-produced whole-robot retail benchmark (isolated from component tables)",
-      "source_url": "https://www.roboticscenter.ai/store/product/unitree-g1",
-      "snapshot_id": "rc_unitree_g1",
-      "snapshot_sha256": "78db3d98924d1eb03dc63ceede70833694669aa0207329e700deff05cd192691"
+      "source_url": "https://www.roboticscenter.ai/store/product/unitree-g1"
     }
   ]
 }
